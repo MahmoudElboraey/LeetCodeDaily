@@ -1,0 +1,12 @@
+class Solution {
+    public String trafficSignal(int timer) {
+        return switch (timer){
+            case 0 -> "Green";
+            case 30 -> "Orange";
+            default -> {
+                if (timer > 30 && timer <= 90) yield "Red";
+                yield "Invalid";
+            }
+        };
+    }
+}
